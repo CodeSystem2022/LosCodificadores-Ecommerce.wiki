@@ -1,19 +1,19 @@
 ## **PRINCIPALES FUNCIONALIDADES DEL SITIO**
 
-**CATÁLOGO DE COMPONENTES DE COMPUTADORA**
+### **CATÁLOGO DE COMPONENTES DE COMPUTADORA**
 
 Implementación de un catálogo completo que abarca una amplia gama de
 componentes. Cada producto en el catálogo consta de descripciones
 detalladas, especificaciones técnicas, imágenes de alta resolución y disponibilidad en
 stock.
 
-**HERRAMIENTA DE CONFIGURACIÓN PERSONALIZADA DE PC‘S**
+### **HERRAMIENTA DE CONFIGURACIÓN PERSONALIZADA DE PC‘S**
 
 Desarrollo de una interfaz interactiva que permite a los usuarios personalizar sus
 sistemas de computadoras de acuerdo con sus necesidades y preferencias, brindando así la posibilidad de guardar múltiples configuraciones y compararlas antes
 de tomar la decisión final
 
-**CARRITO DE COMPRAS Y SISTEMA DE PAGOS EN LÍNEA**
+### **CARRITO DE COMPRAS Y SISTEMA DE PAGOS EN LÍNEA**
 
 Implementación de un carrito de compras robusto que permite a los usuarios agregar,
 editar y eliminar productos de sus pedidos.
@@ -22,7 +22,7 @@ en línea, incluyendo tarjetas de crédito, PayPal y otras formas de pago popula
 Garantizar la seguridad de los datos del cliente y el cumplimiento de las regulaciones
 de privacidad.
 
-**SISTEMA DE RESEÑAS Y CALIFICACIONES DE PRODUCTOS**
+### **SISTEMA DE RESEÑAS Y CALIFICACIONES DE PRODUCTOS**
 
 Desarrollo de un sistema de revisión y calificación que permite a los clientes dejar
 comentarios y calificaciones sobre los productos que han adquirido.
