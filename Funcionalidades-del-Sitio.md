@@ -30,3 +30,5 @@ Presentación transparente de reseñas de usuarios en las páginas de productos 
 ayudar a otros compradores a tomar decisiones informadas.
 Implementación de medidas para prevenir revisiones falsas y mantener la integridad
 del sistema de calificación.
+
+![Funcionalidad](https://github.com/Cecirib/HolaMundoDeNuevo/blob/main/funncionalidad.png?raw=true)
