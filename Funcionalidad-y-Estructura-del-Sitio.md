@@ -1,4 +1,4 @@
-## **PRINCIPALES FUNCIONALIDADES DEL SITIO**
+## **PRINCIPALES FUNCIONALIDADES**
 
 ### **CATÁLOGO DE COMPONENTES DE COMPUTADORA**
 
@@ -34,7 +34,7 @@ del sistema de calificación.
 ![Funcionalidad](https://github.com/Cecirib/HolaMundoDeNuevo/blob/main/funncionalidad.png?raw=true)
 
 
-## **ESTRUCTURA DEL SITIO**
+## **ESTRUCTURA**
 
 ### **PÁGINA DE INICIO**
 * Encabezado con el logotipo, barra de navegación y función de búsqueda.
