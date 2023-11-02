@@ -36,7 +36,7 @@ del sistema de calificación.
 
 ## **ESTRUCTURA DEL SITIO**
 
-### PÁGINA DE INICIO
+### **PÁGINA DE INICIO**
 * Encabezado con el logotipo, barra de navegación y función de búsqueda.
 * Banner promocional destacado con productos destacados o promociones
 actuales.
@@ -44,40 +44,40 @@ actuales.
 * Testimonios de clientes satisfechos.
 * Enlaces a las páginas de redes sociales y contacto.
 
-### CATEGORÍAS DE PRODUCTOS:
+### **CATEGORÍAS DE PRODUCTOS**
 * Páginas dedicadas a las diferentes categorías de productos, como
 "Procesadores", "Tarjetas Gráficas", "Almacenamiento", etc.
 * Listado de productos con imágenes, nombres y precios.
 * Opciones de filtrado y ordenamiento (por precio, popularidad, etc.).
 
-### PÁGINA DE PRODUCTO INDIVIDUAL:
+### **PÁGINA DE PRODUCTO INDIVIDUAL**
 * Imagen del producto con zoom.
 * Descripción detallada del producto, especificaciones técnicas y características
 clave.
 * Botón de "Agregar al Carrito" y opciones de cantidad.
 * Comentarios y calificaciones de clientes.
 
-### CARRITO DE COMPRAS:
+### **CARRITO DE COMPRAS**
 * Resumen de los productos en el carrito.
 * Posibilidad de modificar las cantidades o eliminar productos.
 * Resumen del costo total y botón de "Pagar".
 
-### PÁGINA DE PAGO:
+### **PÁGINA DE PAGO**
 * Formulario de datos del cliente (nombre, dirección de envío, información de
 contacto, etc.).
 * Selección de la forma de pago (tarjeta de crédito, PayPal, etc.).
 * Resumen final de la compra y botón de "Realizar Pedido".
 
-### PÁGINA DE CONFIRMACIÓN:
+### **PÁGINA DE CONFIRMACIÓN**
 * Confirmación de que la orden se ha realizado con éxito.
 * Resumen de la orden y detalles de contacto para consultas.
 
-### PÁGINAS DE SOPORTE:
+### **PÁGINAS DE SOPORTE**
 * Páginas informativas, como "Políticas de Devolución", "Preguntas Frecuentes",
 "Términos y Condiciones", y "Política de Privacidad".
 * Formulario de contacto para consultas y soporte al cliente.
 
-### PIE DE PÁGINA:
+### **PIE DE PÁGINA**
 * Información de contacto.
 * Enlaces a páginas de políticas y términos.
 * Sellos de seguridad y métodos de pago aceptados.
