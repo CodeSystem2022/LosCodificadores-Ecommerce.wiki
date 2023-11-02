@@ -1,19 +1,19 @@
 ## **PRINCIPALES FUNCIONALIDADES**
 
-### **CATÁLOGO DE COMPONENTES DE COMPUTADORA**
+### **Catálogo de componentes de computadora**
 
 Implementación de un catálogo completo que abarca una amplia gama de
 componentes. Cada producto en el catálogo consta de descripciones
 detalladas, especificaciones técnicas, imágenes de alta resolución y disponibilidad en
 stock.
 
-### **HERRAMIENTA DE CONFIGURACIÓN PERSONALIZADA DE PC‘S**
+### **Herramienta de configuración personalizada de PC's**
 
 Desarrollo de una interfaz interactiva que permite a los usuarios personalizar sus
 sistemas de computadoras de acuerdo con sus necesidades y preferencias, brindando así la posibilidad de guardar múltiples configuraciones y compararlas antes
 de tomar la decisión final
 
-### **CARRITO DE COMPRAS Y SISTEMA DE PAGOS EN LÍNEA**
+### **Carrito de compras y sistema de pagos en línea**
 
 Implementación de un carrito de compras robusto que permite a los usuarios agregar,
 editar y eliminar productos de sus pedidos.
@@ -22,7 +22,7 @@ en línea, incluyendo tarjetas de crédito, PayPal y otras formas de pago popula
 Garantizar la seguridad de los datos del cliente y el cumplimiento de las regulaciones
 de privacidad.
 
-### **SISTEMA DE RESEÑAS Y CALIFICACIONES DE PRODUCTOS**
+### **Sistema de reseñas y calificaciones de productos**
 
 Desarrollo de un sistema de revisión y calificación que permite a los clientes dejar
 comentarios y calificaciones sobre los productos que han adquirido.
@@ -36,7 +36,7 @@ del sistema de calificación.
 
 ## **ESTRUCTURA**
 
-### **PÁGINA DE INICIO**
+### **Página de Inicio**
 * Encabezado con el logotipo, barra de navegación y función de búsqueda.
 * Banner promocional destacado con productos destacados o promociones
 actuales.
@@ -44,40 +44,40 @@ actuales.
 * Testimonios de clientes satisfechos.
 * Enlaces a las páginas de redes sociales y contacto.
 
-### **CATEGORÍAS DE PRODUCTOS**
+### **Categorías de productos**
 * Páginas dedicadas a las diferentes categorías de productos, como
 "Procesadores", "Tarjetas Gráficas", "Almacenamiento", etc.
 * Listado de productos con imágenes, nombres y precios.
 * Opciones de filtrado y ordenamiento (por precio, popularidad, etc.).
 
-### **PÁGINA DE PRODUCTO INDIVIDUAL**
+### **Página de producto individual**
 * Imagen del producto con zoom.
 * Descripción detallada del producto, especificaciones técnicas y características
 clave.
 * Botón de "Agregar al Carrito" y opciones de cantidad.
 * Comentarios y calificaciones de clientes.
 
-### **CARRITO DE COMPRAS**
+### **Carrito de compras**
 * Resumen de los productos en el carrito.
 * Posibilidad de modificar las cantidades o eliminar productos.
 * Resumen del costo total y botón de "Pagar".
 
-### **PÁGINA DE PAGO**
+### **Página de pago**
 * Formulario de datos del cliente (nombre, dirección de envío, información de
 contacto, etc.).
 * Selección de la forma de pago (tarjeta de crédito, PayPal, etc.).
 * Resumen final de la compra y botón de "Realizar Pedido".
 
-### **PÁGINA DE CONFIRMACIÓN**
+### **Página de confirmación**
 * Confirmación de que la orden se ha realizado con éxito.
 * Resumen de la orden y detalles de contacto para consultas.
 
-### **PÁGINAS DE SOPORTE**
+### **Página de soporte**
 * Páginas informativas, como "Políticas de Devolución", "Preguntas Frecuentes",
 "Términos y Condiciones", y "Política de Privacidad".
 * Formulario de contacto para consultas y soporte al cliente.
 
-### **PIE DE PÁGINA**
+### **Pie de página**
 * Información de contacto.
 * Enlaces a páginas de políticas y términos.
 * Sellos de seguridad y métodos de pago aceptados.
