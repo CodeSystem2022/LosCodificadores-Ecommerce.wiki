@@ -43,5 +43,9 @@ implementación: Netlify, Vercel para implementaciones automáticas.
 ### **Pasarelas de pago**
 Integra pasarelas de pago populares como PayPal o MercadoPago.
 
-
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=figma,html,css,js,react,nodejs,mysql,git,github,vercel" />
+  </a>
+</p>
 
