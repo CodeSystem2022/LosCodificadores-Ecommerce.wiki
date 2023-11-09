@@ -1,5 +1,0 @@
-- [Home](pagina1.md)
-- [Funcionalidad y Estructura del Sitio](pagina2.md)
-- [MVC](pagina4.md)
-- [Instalaciones y Configuraciones](pagina3.md)
-- [Tableros del Proyecto](pagina5.md)
