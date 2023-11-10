@@ -14,8 +14,6 @@ Navegar por nuestra tienda es sencillo y el proceso de compra es muy seguro. Som
 
 ## **OBJETIVOS**
 * Crear una plataforma de comercio electrónico para la venta de partes de computadoras y sistemas completos.
-* Ofrecer a los clientes la posibilidad de personalizar y ensamblar sus propias PCs
-según sus necesidades y preferencias.
 * Establecer una presencia en línea sólida y atractiva para los entusiastas de la
 tecnología.
 
@@ -30,9 +28,7 @@ React, Vue.js o incluso jQuery para crear interacciones más dinámicas si es ne
 Node.js con Express: Express es un marco de aplicaciones web para Node.js que
 simplifica el desarrollo del lado del servidor.
 ### **Base de Datos**
-MySQL o PostgreSQL: Estas bases de datos relacionales son robustas y ampliamente
-utilizadas. Son adecuadas para almacenar información de productos, clientes,
-pedidos y más.
+MongoDB: Esta base de datos NoSQL es una opción versátil. Es especialmente adecuada para almacenar información de productos, clientes, pedidos y más, ofreciendo flexibilidad en la gestión de datos
 ### **Herramientas de desarrollo**
 Git y GitHub para el control de versiones y la colaboración en el desarrollo.
 ### **Hospedaje y despliegue**
@@ -45,7 +41,7 @@ Integra pasarelas de pago populares como PayPal o MercadoPago.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,html,css,js,react,nodejs,mysql,git,github,vercel" />
+    <img src="https://skillicons.dev/icons?i=figma,html,css,js,react,nodejs,mongodb,git,github,vercel" />
   </a>
 </p>
 
