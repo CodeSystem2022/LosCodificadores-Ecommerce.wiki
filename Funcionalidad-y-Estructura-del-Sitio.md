@@ -7,31 +7,22 @@ componentes. Cada producto en el catálogo consta de descripciones
 detalladas, especificaciones técnicas, imágenes de alta resolución y disponibilidad en
 stock.
 
-### **Herramienta de configuración personalizada de PC's**
+### **Herramienta de configuración simplificada de PC's**
 
-Desarrollo de una interfaz interactiva que permite a los usuarios personalizar sus
-sistemas de computadoras de acuerdo con sus necesidades y preferencias, brindando así la posibilidad de guardar múltiples configuraciones y compararlas antes
-de tomar la decisión final
+Desarrollo de una interfaz interactiva que permite a los usuarios descubrir configuraciones predefinidas, adaptadas a sus necesidades y preferencias.
 
 ### **Carrito de compras y sistema de pagos en línea**
 
 Implementación de un carrito de compras robusto que permite a los usuarios agregar,
 editar y eliminar productos de sus pedidos.
 Integración con pasarelas de pago seguras y confiables para procesar transacciones
-en línea, incluyendo tarjetas de crédito, PayPal y otras formas de pago populares.
+en línea.
 Garantizar la seguridad de los datos del cliente y el cumplimiento de las regulaciones
 de privacidad.
 
-### **Sistema de reseñas y calificaciones de productos**
 
-Desarrollo de un sistema de revisión y calificación que permite a los clientes dejar
-comentarios y calificaciones sobre los productos que han adquirido.
-Presentación transparente de reseñas de usuarios en las páginas de productos para
-ayudar a otros compradores a tomar decisiones informadas.
-Implementación de medidas para prevenir revisiones falsas y mantener la integridad
-del sistema de calificación.
+![image](https://github.com/CodeSystem2022/LosCodificadores-Ecommerce/assets/111668152/592a6694-7373-42ed-b96d-ab50cbe4b5ae)
 
-![Funcionalidad](https://github.com/Cecirib/HolaMundoDeNuevo/blob/main/funncionalidad.png?raw=true)
 
 
 ## **ESTRUCTURA**
@@ -41,7 +32,6 @@ del sistema de calificación.
 * Banner promocional destacado con productos destacados o promociones
 actuales.
 * Sección de categorías de productos principales.
-* Testimonios de clientes satisfechos.
 * Enlaces a las páginas de redes sociales y contacto.
 
 ### **Categorías de productos**
